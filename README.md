@@ -1,2 +1,3 @@
 # CyberSecurity
-Cybver is a cybersecurity-focused platform designed to enhance security awareness, skill development, and threat intelligence through interactive tools, educational resources, and modern web technologies.
+A collection of cybersecurity projects, tools, and learning resources focused on network security, ethical hacking, vulnerability assessment, penetration testing, and security best practices.
+
